@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.safetensors
+*.whl
+*.egg-info/
+.venv/
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+uv.lock
+!/src/irodori_acting/assets/tokenizer_config.json

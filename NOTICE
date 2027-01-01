@@ -1,0 +1,24 @@
+Irodori-Onkyo-Kantoku
+Copyright (c) 2027 Poyo-Yon
+
+The original inference code, CLI and tests are under the MIT License (LICENSE).
+The model, its settings and tokenizer assets are under the Apache License,
+Version 2.0 (LICENSE-APACHE). These include the files under irodori_acting/assets
+and the upstream tokenizer source under irodori_acting/_line.
+
+Base model and tokenizer: line-corporation/line-distilbert-base-japanese
+https://huggingface.co/line-corporation/line-distilbert-base-japanese/tree/c32d05753d0d4be0f60482291a9452ec7e6f7d68
+Copyright 2021 LINE Corporation
+Copyright 2023 LINE Corporation.
+Copyright 2020 The HuggingFace Inc. team.
+
+Changes by Poyo-Yon: fine-tuned the encoder for Japanese dialogue, replaced
+the masked-language-model head with acting tag predictors, exported the
+combined parameters to model.safetensors and added inference options.
+The model configuration reflects this task. The tokenizer configuration
+uses the packaged tokenizer instead of the remote AutoTokenizer mapping.
+The upstream tokenizer Python files and spiece.model are unchanged.
+
+Irodori-TTS is a separate project by Aratako. This unofficial utility
+produces tagged text only. No Irodori-TTS weights, voice recordings,
+training dialogues or speech synthesis software are included.
